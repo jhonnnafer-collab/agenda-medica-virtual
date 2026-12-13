@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Clínica famidañar EPS | Agenda médica</title>
+  <link rel="stylesheet" href="styles.css">
+
+  <script src="app.js" defer></script>
+
+</head>
+
+
+<body>
+  
+  
+  <header class="encabezado"><div class="contenedor hero"><div class="marca">✚ Clínica famidañar EPS <span>· Sistema educativo</span></div><h1>Tu salud, bien organizada.</h1><p>Agenda y administra tus citas médicas desde un solo lugar.</p><a class="enlace" href="#agendar">Agendar una cita ↓</a></div></header>
+  <main class="contenedor">
+
+
+
+
+              <section class="panel equipo-panel"><div class="seccion-titulo"><div><span class="eyebrow">NUESTRO EQUIPO</span><h2>Profesionales disponibles</h2><p class="secundario">Elige la especialidad y el profesional que prefieras.</p></div><span class="pill">Atención personalizada</span></div><div id="equipo" class="equipo"></div></section>
+               <div class="columnas">
+      <section class="panel formulario-panel" id="agendar">
+        <div class="banner-form"><span class="banner-icono" aria-hidden="true">✚</span><div><span class="eyebrow">AGENDA MÉDICA</span><h2>Reserva tu cita</h2><p>Completa los datos para solicitar una atención.</p></div></div>
+        <form id="formulario">
+                        <label for="nombre">Nombre del paciente</label><input id="nombre" required placeholder="Ej. María López" maxlength="80" autocomplete="name">
+                       <label for="documento">Documento (ficticio)</label><input id="documento" required placeholder="Ej. P001" maxlength="30">
+                      <label for="especialidad">Especialidad</label><select id="especialidad" required><option value="">Selecciona una especialidad</option></select>
+                    <label for="doctor">Doctor</label><select id="doctor" required disabled><option value="">Primero selecciona una especialidad</option></select>
+              
+                    <label for="enfermera">Profesional de enfermería</label><select id="enfermera" required><option value="">Selecciona una opción</option></select>
+                 
+                   
+                    <button type="submit" class="principal">Confirmar cita <span aria-hidden="true">→</span></button><p id="mensaje" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+      <section class="panel citas-panel"><div class="seccion-titulo"><div><span class="eyebrow">SEGUIMIENTO</span><h2>Citas registradas <span id="contador" class="contador">0</span></h2><p class="secundario">Consulta o cancela las citas de esta sesión.</p></div></div><div id="citas" aria-live="polite"></div></section>
+    </div>
+  </main>
+  <footer class="contenedor">Proyecto educativo · Utiliza únicamente datos ficticios. Las citas no se almacenan al cerrar o recargar.</footer>
+</body>
+</html>

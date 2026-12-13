@@ -1,0 +1,271 @@
+/* Diseño de Clínica Azul */
+:root{--azul:#1254b5;
+
+
+    --azul-oscuro:#082c68;
+
+    --texto:#19345b;--muted:#647b9d;
+
+
+    --borde:#dce7f7;--blanco:#fff;
+
+    --exito:#0b7d6b;--error:#b22e48}
+
+
+            *{box-sizing:border-box}
+            html{scroll-behavior:smooth}
+        
+        
+        
+            body{margin:0;
+    font-family:system-ui,-apple-system,Segoe UI,sans-serif;
+    color:var(--texto);
+    background:linear-gradient(135deg,#e9f4ff 0%,#c4dcff 45%,#f2f8ff 100%);
+    min-height:100vh}
+
+    
+                .contenedor{width:min(1120px,calc(100% - 36px));margin:auto}.encabezado{
+    background:linear-gradient(115deg,#061d4b 0%,#1457b6 55%,#45a7f4 100%);
+    color:white;
+    padding:30px 0 82px;
+    position:relative;
+    overflow:hidden}.encabezado:after{content:"";
+        position:absolute;
+        right:-70px;top:-130px;
+        width:430px;
+        height:430px;
+        border:60px solid #ffffff12;
+        border-radius:50%;
+        pointer-events:none}.hero{position:relative;
+            z-index:1}.marca{font-weight:800;
+                letter-spacing:.02em}
+                .marca span{font-size:.78rem;font-weight:500;opacity:.8}
+                .hero h1{font-size:clamp(2.1rem,5vw,3.5rem);line-height:1.1;margin:36px 0 12px;max-width:640px}
+                .hero p{font-size:1.07rem;color:#dceaff;max-width:560px}
+                
+                .enlace{display:inline-block;
+                    margin-top:18px;
+                    padding:12px 20px;
+                    border:1px solid #ffffff80;
+                    color:white;
+                    text-decoration:none;
+                    border-radius:12px;
+                    font-weight:700}
+                    
+                    
+  
+  
+                    .enlace:hover{background:#ffffff22}
+
+main{position:relative;
+
+    margin-top:-42px!important;
+    padding-bottom:32px}
+    .panel{background:#fffffff2;
+        border:1px solid #ffffffaa;
+        border-radius:22px;
+        box-shadow:0 14px 45px #173f7b16;
+        overflow:hidden}
+
+
+        .equipo-panel{padding:28px;
+            margin-bottom:24px}
+            
+            
+            .seccion-titulo{display:flex;
+                justify-content:space-between;
+                gap:15px;
+                align-items:start}
+                
+                
+                .eyebrow{font-size:.72rem;
+                    font-weight:800;
+                    letter-spacing:.15em;
+                    color:#2674c7}
+                    
+                    .seccion-titulo h2,.banner-form h2{margin:7px 0 8px;
+                        font-size:1.55rem}
+                        
+                        
+                        .secundario{color:var(--muted);
+                            margin:0 0 22px;
+                            line-height:1.5}
+                            
+                            
+                            .pill{font-size:.75rem;
+                                
+                                border-radius:30px;
+                                background:#e5f3ff;
+                                color:#1460aa;
+                                padding:10px 14px;
+                                white-space:nowrap}.
+                                
+                                
+                                equipo{display:grid;
+                                    grid-template-columns:repeat(3,minmax(0,1fr));
+                                    gap:13px}
+                                    
+                                    .equipo-tarjeta{background:linear-gradient(155deg,#f6fbff,#eaf3ff);
+                                        border:1px solid var(--borde);
+                                        border-radius:15px;
+                                        padding:17px}.equipo-tarjeta
+                                        
+                                        .avatar{display:inline-grid;
+                                            place-items:center;
+                                            width:42px;
+                                            height:42px;
+                                            border-radius:12px;
+                                            background:#d2e9ff;
+                                            color:#1262bd;
+                                            font-weight:800;
+                                            margin-bottom:12px}
+                                            
+                                            .equipo-tarjeta strong{display:block}
+                                            
+                                            .equipo-tarjeta small{display:block;
+                                                color:var(--muted);
+                                                margin-top:4px}
+                                                
+                                                .columnas{display:grid;
+                                                    grid-template-columns:1.05fr .95fr;
+                                                    gap:24px;
+                                                    align-items:start}
+                                                    
+                                                    .formulario-panel form{padding:26px}.
+                                                    
+                                                    banner-form{background:linear-gradient(115deg,#0b3880,#1972cf 75%,#56b3fa);
+                                                        color:white;
+                                                        display:flex;
+                                                        gap:20px;
+                                                        align-items:center;
+                                                        padding:26px}
+                                                        
+                                                        .banner-form 
+                                                        
+                                                        .eyebrow{color:#bfe7ff}
+                                                        
+                                                        .banner-form h2{font-size:1.7rem}
+                                                        
+                                                        .banner-form p{margin:0;
+                                                            color:#e5f4ff;
+                                                            font-size:.93rem}
+                                                            
+                                                            .banner-icono{font-size:2rem;
+                                                                background:#ffffff22;
+                                                                border:1px solid #ffffff44;
+                                                                width:64px;
+                                                                height:64px;
+                                                                flex-shrink:0;
+                                                                border-radius:18px;
+                                                                display:grid;
+                                                                place-items:center}
+                                                                
+                                                                label{display:block;
+                                                                    font-weight:700;
+                                                                    font-size:.88rem;
+                                                                    margin:16px 0 8px}
+                                                                    
+                                                                    
+                                                                    input,select{width:100%;
+                                                                        padding:13px 14px;
+                                                                        border:1px solid #c9d9ed;
+                                                                        border-radius:11px;
+                                                                        background:white;
+                                                                        color:var(--texto);
+                                                                        font:inherit;
+                                                                        outline:none}
+                                                                        input:focus,select:focus{border-color:#247cde;
+                                                                            box-shadow:0 0 0 3px #247cde22}
+                                                                            
+                                                                            select:disabled{background:#f1f5fa;
+                                                                                color:#8294a9}
+                                                                                
+                                                                                .fechas{display:grid;
+                                                                                    grid-template-columns:1fr 1fr;
+                                                                                    gap:14px}
+                                                                                    
+                                                                                    .principal{width:100%;
+                                                                                        border:0;
+                                                                                        background:linear-gradient(90deg,#0c4da6,#268ce7);
+                                                                                        color:white;padding:15px;
+                                                                                        border-radius:12px;
+                                                                                        font:inherit;
+                                                                                        font-weight:800;
+                                                                                        margin-top:24px;
+                                                                                        cursor:pointer;
+                                                                                        display:flex;
+                                                                                        justify-content:space-between;
+                                                                                        align-items:center}
+                                                                                        
+                                                                                        
+                                                                                        .principal:hover{filter:brightness(1.08)}
+                                                                                        
+                                                                                        #mensaje{min-height:20px;
+                                                                                            color:var(--exito);
+                                                                                            font-weight:700;
+                                                                                            font-size:.88rem}
+                                                                                            
+                                                                                            #mensaje.error{color:var(--error)}
+                                                                                            
+                                                                                            .citas-panel{padding:27px}
+                                                                                            
+                                                                                            .contador{display:inline-block;
+                                                                                                background:#e1efff;
+                                                                                                color:#1461b8;
+                                                                                                border-radius:9px;
+                                                                                                font-size:.9rem;
+                                                                                                padding:5px 10px
+                                                                                                vertical-align:middle}
+                                                                                                
+                                                                                                .vacio{text-align:center;
+                                                                                                    background:#f5f9ff;
+                                                                                                    border:1px dashed #b9d3f1;
+                                                                                                    border-radius:15px;
+                                                                                                    padding:42px 18px;
+                                                                                                    color:var(--muted)}
+                                                                                                    
+                                                                                                    .vacio .icono{font-size:2rem;
+                                                                                                        display:block;
+                                                                                                        margin-bottom:10px}
+                                                                                                        
+                                                                                                        .cita{border:1px solid
+                                                                                                             var(--borde);
+                                                                                                             border-radius:14px;
+                                                                                                             padding:18px;
+                                                                                                             margin-bottom:12px;
+                                                                                                             background:#f8fbff}
+                                                                                                             
+                                                                                                             .cita-top{display:flex;
+                                                                                                                justify-content:space-between;
+                                                                                                                gap:12px;
+                                                                                                                align-items:start}
+                                                                                                                
+                                                                                                                .cita h3{margin:0 0 7px;font-size:1.05rem}
+                                                                                                                .cita p{margin:6px 0;
+                                                                                                                    color:#526b8d;
+                                                                                                                    font-size:.89rem}
+                                                                                                                    
+                                                                                                                    .estado{font-size:.72rem;
+                                                                                                                        background:#d9f7ee;
+                                                                                                                        color:#0b7564;
+                                                                                                                        border-radius:25px;
+                                                                                                                        padding:5px 9px;
+                                                                                                                        white-space:nowrap}
+                                                                                                                        
+                                                                                                                        .cancelar{margin-top:12px;
+                                                                                                                            border:1px solid #efbac4;
+                                                                                                                            background:#fff0f3;
+                                                                                                                            color:#a52c48;
+                                                                                                                            border-radius:9px;
+                                                                                                                            padding:9px 13px;
+                                                                                                                            cursor:pointer;
+                                                                                                                            font-weight:700}
+                                                                                                                            
+                                                                                                                            .cancelar:hover{background:#ffe0e6}
+                                                                                                                            
+                                                                                                                            footer{padding:10px 0 34px;
+                                                                                                                                color:#537094;
+                                                                                                                                text-align:center;
+                                                                                                                                font-size:.8rem}
+                                                                                                                                
+                                                                                                                                @media(max-width:780px){.columnas{grid-template-columns:1fr}.equipo{grid-template-columns:repeat(2,minmax(0,1fr))}.pill{display:none}}@media(max-width:480px){.equipo{grid-template-columns:1fr}.fechas{grid-template-columns:1fr}.equipo-panel,.citas-panel{padding:20px}.formulario-panel form{padding:20px}.banner-form{padding:22px}.marca span{display:block;margin-top:3px}}
